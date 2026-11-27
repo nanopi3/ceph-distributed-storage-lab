@@ -1,0 +1,1 @@
+Synthetic object content for a local storage experiment.
